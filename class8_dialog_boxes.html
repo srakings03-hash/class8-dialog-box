@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="alert('Hello')">Alert</button>
+<button onclick="msg()">Confirm</button>
+<button onclick="name()">Prompt</button>
+
+<p id="r"></p>
+
+<script>
+function msg() {
+  if (confirm("Continue?"))
+    r.innerHTML = "OK clicked";
+  else
+    r.innerHTML = "Cancel clicked";
+}
+
+function name() {
+  var n = prompt("Name?");
+  if (n) r.innerHTML = n;
+}
+</script>
+
+</body>
+</html>
